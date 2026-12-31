@@ -24,7 +24,7 @@ Hoy trabajo con **desarrollo asistido por IA bajo control humano**. Agentes (Cla
 
 ## 🚀 Lo que estoy construyendo ahora
 
-### 🐉 Hydra: oficina remota con agentes de IA
+### 🐉 ZU: oficina remota con agentes de IA
 > 2026 · Ubuntu VPS · Docker · Caddy · Node.js · Python · Telegram Bot API · Whisper · Claude Code · restic
 
 Plataforma propia para operar todos mis proyectos de clientes desde el celular, con flujo de aprobación de punta a punta:
